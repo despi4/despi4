@@ -6,7 +6,7 @@
 
 <p align="center">𝚂𝚘𝚏𝚝𝚠𝚊𝚛𝚎 𝙴𝚗𝚐𝚒𝚗𝚎𝚎𝚛 𝚝𝚞𝚛𝚗𝚒𝚗𝚐 𝚒𝚍𝚎𝚊𝚜 𝚒𝚗𝚝𝚘 𝚠𝚘𝚛𝚔𝚒𝚗𝚐 𝚙𝚛𝚘𝚓𝚎𝚌𝚝𝚜</p>
 
-### **𝚃𝚎𝚌𝚑 𝚂𝚝𝚊𝚌𝚔**:
+## 𝐓𝐞𝐜𝐡 𝐒𝐭𝐚𝐜𝐤:
 
 **AI & ML**  
 
@@ -32,7 +32,7 @@
 ![Kubernetes](https://img.shields.io/badge/kubernetes-4F46E5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Git](https://img.shields.io/badge/git-EA580C?style=for-the-badge&logo=git&logoColor=white)
 
-### **𝚂𝚘𝚌𝚒𝚊𝚕𝚜**:
+## 𝐒𝐨𝐜𝐢𝐚𝐥𝐬:
 
 [![Instagram](https://img.shields.io/badge/Instagram-101012?style=for-the-badge&logo=Instagram&logoColor=FFC300)](https://instagram.com/almazeck)
 [![Telegram](https://img.shields.io/badge/Telegram-101012?style=for-the-badge&logo=telegram&logoColor=FFC300)](https://t.me/almadiyy)
