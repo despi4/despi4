@@ -6,9 +6,9 @@
 
 <p align="center">𝚂𝚘𝚏𝚝𝚠𝚊𝚛𝚎 𝙴𝚗𝚐𝚒𝚗𝚎𝚎𝚛 𝚝𝚞𝚛𝚗𝚒𝚗𝚐 𝚒𝚍𝚎𝚊𝚜 𝚒𝚗𝚝𝚘 𝚠𝚘𝚛𝚔𝚒𝚗𝚐 𝚙𝚛𝚘𝚓𝚎𝚌𝚝𝚜</p>                                                      
                                                                                            
-## 𝐓𝐞𝐜𝐡 𝐒𝐭𝐚𝐜𝐤:
+## Tech Stack:
 
-**AI & ML**  
+AI & ML  
 
 ![Python](https://img.shields.io/badge/python-0F6BD1?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-5B21B6?style=for-the-badge&logo=pandas&logoColor=white)
@@ -16,7 +16,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-4338CA?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![pytorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)
 
-**Backend & Database**  
+Backend & Database  
 
 ![Go](https://img.shields.io/badge/go-1D4ED8?style=for-the-badge&logo=go&logoColor=white)
 ![Gin](https://img.shields.io/badge/gin-2563EB?style=for-the-badge&logo=gin&logoColor=white)
@@ -25,13 +25,13 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-0E7490?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/redis-BD100D?style=for-the-badge&logo=redis&logoColor=white)
 
-**Infrastructure**  
+Infrastructure 
 
 ![Docker](https://img.shields.io/badge/docker-0D9488?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/kubernetes-4F46E5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Git](https://img.shields.io/badge/git-EA580C?style=for-the-badge&logo=git&logoColor=white)
 
-## 𝐒𝐨𝐜𝐢𝐚𝐥𝐬:
+## Socials:
 
 [![Instagram](https://img.shields.io/badge/Instagram-101012?style=for-the-badge&logo=Instagram&logoColor=FFC300)](https://instagram.com/almazeck)
 [![Telegram](https://img.shields.io/badge/Telegram-101012?style=for-the-badge&logo=telegram&logoColor=FFC300)](https://t.me/almadiyy)
