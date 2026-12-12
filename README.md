@@ -34,8 +34,8 @@
 
 ### **𝚂𝚘𝚌𝚒𝚊𝚕𝚜**:
 
-[![Instagram](https://img.shields.io/badge/Instagram-7C3AED?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/almazeck)
-[![Telegram](https://img.shields.io/badge/Telegram-6D28D9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/almadiyy)
-[![Email](https://img.shields.io/badge/Email-9333EA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m3sfery@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/linkedin-C026D3?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/almadi-madiuly-530029373)
-[![LeetCode](https://img.shields.io/badge/LeetCode-E11D48?style=for-the-badge&logo=LeetCode&logoColor=white)](https://leetcode.com/u/Despi)
+[![Instagram](https://img.shields.io/badge/Instagram-101012?style=for-the-badge&logo=Instagram&logoColor=FFC300)](https://instagram.com/almazeck)
+[![Telegram](https://img.shields.io/badge/Telegram-101012?style=for-the-badge&logo=telegram&logoColor=FFC300)](https://t.me/almadiyy)
+[![Email](https://img.shields.io/badge/Email-101012?style=for-the-badge&logo=gmail&logoColor=FFC300)](mailto:m3sfery@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/linkedin-101012?style=for-the-badge&logo=linkedin&logoColor=FFC300)](https://linkedin.com/in/almadi-madiuly-530029373)
+[![LeetCode](https://img.shields.io/badge/LeetCode-101012?style=for-the-badge&logo=LeetCode&logoColor=FFC300)](https://leetcode.com/u/Despi)
