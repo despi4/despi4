@@ -19,18 +19,18 @@
 
 **Backend & Database**  
 
-![Go](https://img.shields.io/badge/go-21AEDB?style=for-the-badge&logo=go&logoColor=white)
-![Gin](https://img.shields.io/badge/gin-1CA8D4?style=for-the-badge&logo=gin&logoColor=white)
-![Echo](https://img.shields.io/badge/echo-18A1C9?style=for-the-badge&logo=go&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-1599BF?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-108EB2?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-#0D7896?style=for-the-badge&logo=redis&logoColor=white)
+![Go](https://img.shields.io/badge/go-1D4ED8?style=for-the-badge&logo=go&logoColor=white)
+![Gin](https://img.shields.io/badge/gin-2563EB?style=for-the-badge&logo=gin&logoColor=white)
+![Echo](https://img.shields.io/badge/echo-0284C7?style=for-the-badge&logo=go&logoColor=white)
+![Postgres](https://img.shields.io/badge/postgres-0369A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-0E7490?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/redis-0891B2?style=for-the-badge&logo=redis&logoColor=white)
 
 **Infrastructure**  
 
-![Docker](https://img.shields.io/badge/docker-30B041?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-#23802F?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/git-#23802F?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-0D9488?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/kubernetes-4F46E5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Git](https://img.shields.io/badge/git-EA580C?style=for-the-badge&logo=git&logoColor=white)
 
 ### **𝚂𝚘𝚌𝚒𝚊𝚕𝚜**:
 
