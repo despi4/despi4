@@ -14,8 +14,7 @@
 ![Pandas](https://img.shields.io/badge/pandas-5B21B6?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/numpy-4F46E5?style=for-the-badge&logo=numpy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-4338CA?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-3730A3?style=for-the-badge&logo=openai&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-2563EB?style=for-the-badge&logo=langchain&logoColor=white)
+![pytorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)
 
 **Backend & Database**  
 
