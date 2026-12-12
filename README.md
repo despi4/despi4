@@ -10,32 +10,32 @@
 
 **AI & ML**  
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-00A67E?style=for-the-badge&logo=langchain&logoColor=white)
+![Python](https://img.shields.io/badge/python-6D28D9?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-5B21B6?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/numpy-4F46E5?style=for-the-badge&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-4338CA?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-3730A3?style=for-the-badge&logo=openai&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-2563EB?style=for-the-badge&logo=langchain&logoColor=white)
 
 **Backend & Database**  
 
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![Gin](https://img.shields.io/badge/gin-%23008ECF.svg?style=for-the-badge&logo=gin&logoColor=white)
-![Echo](https://img.shields.io/badge/echo-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
+![Go](https://img.shields.io/badge/go-1D4ED8?style=for-the-badge&logo=go&logoColor=white)
+![Gin](https://img.shields.io/badge/gin-2563EB?style=for-the-badge&logo=gin&logoColor=white)
+![Echo](https://img.shields.io/badge/echo-0284C7?style=for-the-badge&logo=go&logoColor=white)
+![Postgres](https://img.shields.io/badge/postgres-0369A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-0E7490?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/redis-0891B2?style=for-the-badge&logo=redis&logoColor=white)
 
 **Infrastructure**  
 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-0D9488?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/kubernetes-4F46E5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Git](https://img.shields.io/badge/git-EA580C?style=for-the-badge&logo=git&logoColor=white)
 
 ### **𝚂𝚘𝚌𝚒𝚊𝚕𝚜**:
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/almazeck)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/almadiyy)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m3sfery@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/almadi-madiuly-530029373)
-[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06)](https://leetcode.com/u/despi4)
+[![Instagram](https://img.shields.io/badge/Instagram-7C3AED?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/almazeck)
+[![Telegram](https://img.shields.io/badge/Telegram-6D28D9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/almadiyy)
+[![Email](https://img.shields.io/badge/Email-9333EA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m3sfery@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/linkedin-C026D3?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/almadi-madiuly-530029373)
+[![LeetCode](https://img.shields.io/badge/LeetCode-E11D48?style=for-the-badge&logo=LeetCode&logoColor=white)](https://leetcode.com/u/Despi)
