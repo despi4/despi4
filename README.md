@@ -8,7 +8,7 @@
                                                                                            
 ## Tech Stack:
 
-AI & ML  
+𝙰𝙸 & 𝙼𝙻 
 
 ![Python](https://img.shields.io/badge/python-0F6BD1?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-5B21B6?style=for-the-badge&logo=pandas&logoColor=white)
@@ -16,7 +16,7 @@ AI & ML
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-4338CA?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![pytorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)
 
-Backend & Database  
+𝙱𝚊𝚌𝚔𝚎𝚗𝚍 & 𝙳𝚊𝚝𝚊𝚋𝚊𝚜𝚎 
 
 ![Go](https://img.shields.io/badge/go-1D4ED8?style=for-the-badge&logo=go&logoColor=white)
 ![Gin](https://img.shields.io/badge/gin-2563EB?style=for-the-badge&logo=gin&logoColor=white)
@@ -25,7 +25,7 @@ Backend & Database
 ![MongoDB](https://img.shields.io/badge/MongoDB-0E7490?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/redis-BD100D?style=for-the-badge&logo=redis&logoColor=white)
 
-Infrastructure 
+𝙸𝚗𝚏𝚛𝚊𝚜𝚝𝚛𝚞𝚌𝚝𝚞𝚛𝚎
 
 ![Docker](https://img.shields.io/badge/docker-0D9488?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/kubernetes-4F46E5?style=for-the-badge&logo=kubernetes&logoColor=white)
