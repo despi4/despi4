@@ -10,7 +10,7 @@
 
 **AI & ML**  
 
-![Python](https://img.shields.io/badge/python-6D28D9?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/python-0F6BD1?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-5B21B6?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/numpy-4F46E5?style=for-the-badge&logo=numpy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-4338CA?style=for-the-badge&logo=scikit-learn&logoColor=white)
@@ -24,7 +24,7 @@
 ![Echo](https://img.shields.io/badge/echo-0284C7?style=for-the-badge&logo=go&logoColor=white)
 ![Postgres](https://img.shields.io/badge/postgres-0369A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0E7490?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-0891B2?style=for-the-badge&logo=redis&logoColor=white)
+![Redis](https://img.shields.io/badge/redis-BD100D?style=for-the-badge&logo=redis&logoColor=white)
 
 **Infrastructure**  
 
