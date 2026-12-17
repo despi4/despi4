@@ -8,15 +8,15 @@
 
 ## Projects 
 
-### 📦 [Cargos](https://github.com/despi4/cargos) · Микросервисный бэкенд
+### 📦 [Cargos](https://github.com/despi4/cargos) · Microservice Backend
 
-A warehouse and procurement management platform. Behind a single API Gateway, six services operate: authentication, inventory, procurement, consumption history, recommendations, and notifications.
-**Stask:** `Go` · `Gin` · `PostgreSQL` · `Redis` · `RabbitMQ` · `gRPC`
+A warehouse and procurement management platform.
+**Stack:** `Go` · `Gin` · `PostgreSQL` · `Redis` · `RabbitMQ` · `gRPC`
 
-### ❄️ [Snow Load](https://github.com/despi4/snow-load) · Go Concurrency
-
-A drone delivery simulator during a snowstorm in Astana. Drones pick up tasks from a bounded queue, execute them concurrently, and send results to a shared channel. It features timeouts, task cancellation, and drone health monitoring.
-**Stask:** `Go` · `Goroutines` · `Channels` · `Mutex` · `Context`  
+### ❄️ [Snow Load](https://github.com/despi4/snow-load) · Go Concurrency · [`Go` `Goroutines` `Channels` `Mutex` `Context`]
+  
+A drone delivery simulator during a snowstorm in Astana.
+**Stack:** `Go` · `Goroutines` · `Channels` · `Mutex` · `Context`  
 **Patterns:** `Worker Pool` · `Fan-out` · `Fan-in` · `Pipeline`
                                                                                            
 ## Tech Stack
