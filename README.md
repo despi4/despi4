@@ -4,9 +4,22 @@
 
 <h1 align="center">𝙷𝚒, 𝙸'𝚖 𝙰𝚕𝚖𝚊𝚍𝚒</h1>
 
-<p align="center">𝚂𝚘𝚏𝚝𝚠𝚊𝚛𝚎 𝙴𝚗𝚐𝚒𝚗𝚎𝚎𝚛 𝚝𝚞𝚛𝚗𝚒𝚗𝚐 𝚒𝚍𝚎𝚊𝚜 𝚒𝚗𝚝𝚘 𝚠𝚘𝚛𝚔𝚒𝚗𝚐 𝚙𝚛𝚘𝚓𝚎𝚌𝚝𝚜</p>                                                      
+<p align="center">𝚂𝚘𝚏𝚝𝚠𝚊𝚛𝚎 𝙴𝚗𝚐𝚒𝚗𝚎𝚎𝚛 𝚝𝚞𝚛𝚗𝚒𝚗𝚐 𝚒𝚍𝚎𝚊𝚜 𝚒𝚗𝚝𝚘 𝚠𝚘𝚛𝚔𝚒𝚗𝚐 𝚙𝚛𝚘𝚓𝚎𝚌𝚝𝚜</p>
+
+## Projects 
+
+### 📦 [Cargos](https://github.com/despi4/cargos) · Микросервисный бэкенд
+
+A warehouse and procurement management platform. Behind a single API Gateway, six services operate: authentication, inventory, procurement, consumption history, recommendations, and notifications.
+**Stask:** `Go` · `Gin` · `PostgreSQL` · `Redis` · `RabbitMQ` · `gRPC`
+
+### ❄️ [Snow Load](https://github.com/despi4/snow-load) · Go Concurrency
+
+A drone delivery simulator during a snowstorm in Astana. Drones pick up tasks from a bounded queue, execute them concurrently, and send results to a shared channel. It features timeouts, task cancellation, and drone health monitoring.
+**Stask:** `Go` · `Goroutines` · `Channels` · `Mutex` · `Context`  
+**Patterns:** `Worker Pool` · `Fan-out` · `Fan-in` · `Pipeline`
                                                                                            
-## Tech Stack:
+## Tech Stack
 
 𝙰𝙸 & 𝙼𝙻 
 
@@ -31,7 +44,7 @@
 ![Kubernetes](https://img.shields.io/badge/kubernetes-4F46E5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Git](https://img.shields.io/badge/git-EA580C?style=for-the-badge&logo=git&logoColor=white)
 
-## Socials:
+## Socials
 
 [![Instagram](https://img.shields.io/badge/Instagram-101012?style=for-the-badge&logo=Instagram&logoColor=FFC300)](https://instagram.com/almazeck)
 [![Telegram](https://img.shields.io/badge/Telegram-101012?style=for-the-badge&logo=telegram&logoColor=FFC300)](https://t.me/almadiyy)
