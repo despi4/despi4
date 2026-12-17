@@ -8,9 +8,7 @@
 
 ## Projects 
 
-#### 📦 [Cargos](https://github.com/despi4/cargos) · Microservice Backend
-<sub><i>`Go` · `Gin` · `PostgreSQL` · `Redis` · `RabbitMQ` · `gRPC`</i></sub>
-<p>A warehouse and procurement management platform.</p>
+#### 📦 [Cargos](https://github.com/despi4/cargos) · A warehouse and procurement management platform | <sub><i>`Go` · `Gin` · `PostgreSQL` · `Redis` · `RabbitMQ` · `gRPC`</i></sub>
 
 #### ❄️ [Snow Load](https://github.com/despi4/snow-load) · Go Concurrency
 <sub><i>`Concurrency` · `Worker Pool` · `Fan-out` · `Fan-in` · `Pipeline`</i></sub>
