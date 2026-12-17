@@ -8,11 +8,9 @@
 
 ## Projects 
 
-#### 📦 [Cargos](https://github.com/despi4/cargos) · A warehouse and procurement management platform | <sub><i>`Go` · `Gin` · `PostgreSQL` · `Redis` · `RabbitMQ` · `gRPC`</i></sub>
+#### 📦 [Cargos](https://github.com/despi4/cargos) · A warehouse and procurement management platform | `Go` · `Gin` · `PostgreSQL` · `Redis` · `RabbitMQ` · `gRPC`
 
-#### ❄️ [Snow Load](https://github.com/despi4/snow-load) · Go Concurrency
-<sub><i>`Concurrency` · `Worker Pool` · `Fan-out` · `Fan-in` · `Pipeline`</i></sub>
-<p>A drone delivery simulator during a snowstorm in Astana.</p>
+#### ❄️ [Snow Load](https://github.com/despi4/snow-load) · A drone delivery simulator during a snowstorm in Astana | `Concurrency` · `Worker Pool` · `Fan-out` · `Fan-in` · `Pipeline`
                                                                                            
 ## Tech Stack
 
