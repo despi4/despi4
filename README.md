@@ -9,11 +9,12 @@
 ## Projects 
 
 ### 📦 [Cargos](https://github.com/despi4/cargos) · Microservice Backend
-
+<sub><i>`Go` · `Gin` · `PostgreSQL` · `Redis` · `RabbitMQ` · `gRPC`</i></sub>
 A warehouse and procurement management platform.
 **Stack:** `Go` · `Gin` · `PostgreSQL` · `Redis` · `RabbitMQ` · `gRPC`
 
-### ❄️ [Snow Load](https://github.com/despi4/snow-load) · Go Concurrency · [`Go` `Goroutines` `Channels` `Mutex` `Context`]
+### ❄️ [Snow Load](https://github.com/despi4/snow-load) · Go Concurrency
+
   
 A drone delivery simulator during a snowstorm in Astana.
 **Stack:** `Go` · `Goroutines` · `Channels` · `Mutex` · `Context`  
