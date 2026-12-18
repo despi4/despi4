@@ -32,7 +32,7 @@
 
 𝙼𝚎𝚜𝚜𝚊𝚐𝚎 𝙱𝚛𝚘𝚔𝚎𝚛𝚜
 
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-C74F16?style=for-the-badge&logo=apachekafka)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-C71674?style=for-the-badge&logo=apachekafka)
 ![RabbitMQ](https://img.shields.io/badge/Rabbitmq-790AA8?style=for-the-badge&logo=rabbitmq&logoColor=white)
 
 𝙸𝚗𝚏𝚛𝚊𝚜𝚝𝚛𝚞𝚌𝚝𝚞𝚛𝚎
