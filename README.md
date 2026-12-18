@@ -26,7 +26,7 @@
 
 ![Go](https://img.shields.io/badge/go-1D4ED8?style=for-the-badge&logo=go&logoColor=white)
 ![Gin](https://img.shields.io/badge/gin-2563EB?style=for-the-badge&logo=gin&logoColor=white)
-![Echo](https://img.shields.io/badge/echo-0284C7?style=for-the-badge&logo=go&logoColor=white)
+![Docker Image Last Updated](https://img.shields.io/docker/last-updated/:user/:repo)
 ![Postgres](https://img.shields.io/badge/postgres-0369A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0E7490?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/redis-BD100D?style=for-the-badge&logo=redis&logoColor=white)
