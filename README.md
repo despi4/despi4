@@ -26,10 +26,14 @@
 
 ![Go](https://img.shields.io/badge/go-1D4ED8?style=for-the-badge&logo=go&logoColor=white)
 ![Gin](https://img.shields.io/badge/gin-2563EB?style=for-the-badge&logo=gin&logoColor=white)
-![Docker Image Last Updated](https://img.shields.io/docker/last-updated/:user/:repo)
+![Go Chi](https://img.shields.io/badge/go--chi-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Postgres](https://img.shields.io/badge/postgres-0369A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-0E7490?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/redis-BD100D?style=for-the-badge&logo=redis&logoColor=white)
+
+𝙼𝚎𝚜𝚜𝚊𝚐𝚎 𝙱𝚛𝚘𝚔𝚎𝚛𝚜
+
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
+![RabbitMQ](https://img.shields.io/badge/Rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
 
 𝙸𝚗𝚏𝚛𝚊𝚜𝚝𝚛𝚞𝚌𝚝𝚞𝚛𝚎
 
